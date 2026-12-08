@@ -14,7 +14,7 @@ This repository contains prompts used throughout the UGC creation workflow:
 - UGC Creation Workflow: Supporting prompts and instructions featured in the tutorial.
 Follow the complete walkthrough to learn how to create your own UGC item, generate concepts, create 3D models, import them into Roblox Studio, configure wearable accessories, and upload your creations.
 
-YouTube Tutorial: [Watch the UGC Creation Tutorial](https://www.youtube.com/@NytrixPrime_Dev)
+YouTube Tutorial: [Watch the UGC Creation Tutorial](https://www.youtube.com/watch?v=g8hoEbq_qjU)
 - [ChatGPT](https://chatgpt.com/)
 - [Manus AI](https://manus.im/)
 - [Roblox Studio](https://create.roblox.com/)
