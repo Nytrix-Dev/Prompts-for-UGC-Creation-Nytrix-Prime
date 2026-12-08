@@ -16,7 +16,7 @@ Follow the complete walkthrough to learn how to create your own UGC item, genera
 
 YouTube Tutorial: [Watch the UGC Creation Tutorial](https://www.youtube.com/watch?v=g8hoEbq_qjU)
 - [ChatGPT](https://chatgpt.com/)
-- [Manus AI](https://manus.im/)
+- [Manus AI](https://manus.im/invitation/EJJIRYFRIV5FG?utm_source=invitation&utm_medium=social&utm_campaign=copy_link)
 - [Roblox Studio](https://create.roblox.com/)
 - All prompts in this repository are free to access and use.
 - You do not need a paid membership to access these resources.
