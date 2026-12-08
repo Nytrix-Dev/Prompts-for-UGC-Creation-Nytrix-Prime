@@ -35,7 +35,7 @@ Make it suitable for Roblox Studio: preserve UVs and color/material information,
 3. [Roblox Studio](https://create.roblox.com/)
 Learn how to use these prompts and follow the complete UGC creation workflow in Roblox Studio.
 
-[NYTRIX PRIME YouTube Channel](https://www.youtube.com/watch?v=g8hoEbq_qjU)
+[NYTRIX PRIME YouTube Channel](https://www.youtube.com/@NytrixPrime_Dev)
 - All prompts are free to access and use.
 - No paid membership is required.
 - Results may vary depending on the AI tools and uploaded references.
